@@ -1,0 +1,199 @@
+header{
+    background-color: #002147;
+    color: white;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px;
+}
+
+.maindiv{
+height: 40px;
+width: 20px;
+display: flex;
+justify-content: left;
+margin-top: -15px;
+
+
+}
+
+
+
+
+
+
+
+
+nav a{
+height: 50px;
+width: 90%;
+margin: 0;
+box-sizing: border-box;
+padding: 2px;
+
+}
+.a{
+background-color: aqua;
+height: 50px;
+width: 100%;
+gap: 10%;
+
+}
+
+.head{
+background-color: rgb( 0, 0, 0, 0.5);
+width: 100%;
+height: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 30px;
+}
+
+.box4{
+flex: 1;
+background-color: #002147;
+color: white;
+padding: 5px;
+text-align: center;
+border-radius: 1px solid rgba(255,255,255,0.2);
+width: 350px;
+height: 90px;
+
+}
+.mainline{
+width: 100%;
+height: 100%;
+align-items: center;
+display: flex;
+justify-content: center;
+font-size: 60px;
+margin-top: 120px;
+
+
+
+}
+
+.mainline2{
+width: 100%;
+height: 100%;
+align-items: center;
+display: flex;
+justify-content: center;
+font-size: 20px;
+}
+
+.mainline3{
+width: 100%;
+height: 100%;
+align-items: center;
+display: flex;
+justify-content: center;
+font-size: 40px;
+}
+
+
+.ajit1{
+width: 100%;
+height: 100%;
+align-items: center;
+display: flex;
+justify-content: center;
+font-size: 20px;
+
+}
+
+.box5{
+height: 90px;
+width: 350px;
+flex: 1;
+background-color: #002147;
+color: white;
+padding: 5px;
+text-align: center;
+border-radius: 1px solid rgba(255,255,255,0.2);
+}
+
+.box6{
+height: 90px;
+width: 350px;
+flex: 1;
+background-color: #002147;
+color: white;
+padding: 5px;
+text-align: center;
+border-radius: 1px solid rgba(255,255,255,0.2);
+
+}
+.aman{
+display: flex;
+margin-left: 30px;
+gap: 10px;
+align-items: center;
+justify-content: center;
+ height: 100px;   
+width: 1400px;
+margin-top: 50px;
+
+
+}
+
+.bheem{
+height: 20px;
+width: 180px;
+background-color: #002147;
+font-size: 20px;
+color: white;
+color: white;
+padding: 5px;
+text-align: center;
+border-radius: 1px solid rgba(255,255,255,0.2);
+margin-left: 44%;
+
+}
+
+.line2{
+margin-left: 30%;
+align-items: center;
+justify-content: center;
+font-size: 20px;
+width: 500px;
+height: 500px;
+margin-top: -35px;
+}
+.imgmain{
+height: 660px;
+width: 100%;
+background-image: url(https://www.rnsit.ac.in/wp-content/uploads/2025/08/what-is-education-narrow-and-broader-meaning-of-education.jpg);   }
+
+.img2{
+
+height: 400px;
+width: 100%;
+background-image: url(https://cdn.pixabay.com/photo/2024/09/22/23/01/ai-generated-9067131_640.jpg) ;
+}
+
+.ms{  
+margin-top: -170px;
+
+}
+
+.box3{
+display: flex;
+
+
+
+}
+
+.img4{
+background-image: url(https://images8.alphacoders.com/138/thumb-350-1382557.webp);
+height: 400px;
+width: 100%;
+background-repeat: no-repeat;
+background-position: center;
+background-size: 1300px;
+
+
+
+
+}
